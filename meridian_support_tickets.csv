@@ -1,0 +1,53 @@
+ticket_id,created_at,company,region,plan_tier,category,subject,status,assigned_to,first_response_hours,reopened_count,csat_score
+MER-1001,2026-06-14 14:00,Lantern Grocery,North America,Enterprise,Onboarding,Bulk user import rejects valid emails,In Progress,j.lindqvist,5.3,1,5
+MER-1002,2026-07-07 05:00,Marrow Analytics,APAC,Pro,API Errors,Pagination cursor returns duplicates,Open,d.moreau,7.8,0,4
+MER-1003,2026-06-07 10:00,Quaystone Insurance,APAC,Pro,Onboarding,Bulk user import rejects valid emails,Open,d.moreau,13.7,1,3
+MER-1004,2026-07-13 13:00,Saltmarsh Hotels,North America,Enterprise,Feature Request,Add dark mode to the reporting view,Open,a.reyes,1.9,1,5
+MER-1005,2026-07-05 12:00,Harborline Bank,APAC,Enterprise,Feature Request,Need audit log retention beyond 90 days,In Progress,p.nair,33.2,2,2
+MER-1006,2026-06-27 19:00,Alderpoint Telecom,APAC,Free,Onboarding,Training environment missing sample data,In Progress,a.reyes,9.3,0,3
+MER-1007,2026-07-02 16:00,Marrow Analytics,APAC,Enterprise,Performance,Dashboard takes 40 seconds to load,Resolved,p.nair,46.5,1,2
+MER-1008,2026-06-11 05:00,Kestrel Energy,LATAM,Enterprise,Onboarding,Bulk user import rejects valid emails,Open,j.lindqvist,1.9,0,5
+MER-1009,2026-07-14 09:00,Tidepool Marine,North America,Pro,Integrations,Zapier trigger fires twice per event,Open,p.nair,8.9,0,4
+MER-1010,2026-06-04 13:00,Lantern Grocery,APAC,Enterprise,Integrations,Zapier trigger fires twice per event,Waiting on Customer,j.lindqvist,58.7,1,1
+MER-1011,2026-07-04 04:00,Vantage Foods,LATAM,Free,API Errors,Webhook deliveries failing with 500,Open,d.moreau,14.2,1,3
+MER-1012,2026-06-10 14:00,Rushmere Fitness,LATAM,Pro,Data Export,Scheduled export never arrived,Resolved,j.lindqvist,10.3,0,5
+MER-1013,2026-06-15 11:00,Rushmere Fitness,North America,Pro,Login / SSO,Cannot reset password from invite link,Resolved,m.okafor,10.5,2,3
+MER-1014,2026-07-08 00:00,Kestrel Energy,North America,Pro,Login / SSO,Cannot reset password from invite link,Waiting on Customer,s.tanaka,7.2,0,4
+MER-1015,2026-07-14 17:00,Rushmere Fitness,APAC,Pro,Onboarding,Cannot assign roles during setup,Resolved,d.moreau,11.6,0,4
+MER-1016,2026-07-01 02:00,Harborline Bank,Europe,Free,Performance,App freezes when switching projects,Open,p.nair,25.8,0,3
+MER-1017,2026-06-07 19:00,Bluepeak Health,APAC,Enterprise,Onboarding,Cannot assign roles during setup,Resolved,m.okafor,37.5,0,2
+MER-1018,2026-07-06 11:00,Kestrel Energy,North America,Free,Onboarding,Training environment missing sample data,Open,j.lindqvist,16.9,1,2
+MER-1019,2026-07-06 04:00,Deepwell Mining,APAC,Enterprise,Onboarding,Bulk user import rejects valid emails,Waiting on Customer,d.moreau,37.6,1,1
+MER-1020,2026-07-09 17:00,Orbital Media,APAC,Free,Performance,Dashboard takes 40 seconds to load,Open,a.reyes,17.3,0,3
+MER-1021,2026-06-18 07:00,Glasswing Studios,North America,Enterprise,Billing,Tax ID missing from receipt,Resolved,s.tanaka,1.7,1,4
+MER-1022,2026-06-19 00:00,Kestrel Energy,Europe,Pro,Billing,Card declined but plan still shows active,In Progress,j.lindqvist,14.8,0,2
+MER-1023,2026-07-29 02:00,Copperline Travel,North America,Pro,Onboarding,Bulk user import rejects valid emails,Open,j.lindqvist,10.4,0,4
+MER-1024,2026-07-10 06:00,Thistle Education,APAC,Enterprise,Onboarding,Training environment missing sample data,Resolved,p.nair,50.0,2,1
+MER-1025,2026-07-16 06:00,Rushmere Fitness,Europe,Enterprise,API Errors,429 rate limit on endpoints that used to work,In Progress,m.okafor,6.2,0,4
+MER-1026,2026-07-23 16:00,Bluepeak Health,North America,Enterprise,Data Export,Cannot export more than 10k rows,Resolved,s.tanaka,5.9,0,5
+MER-1027,2026-07-27 22:00,Kestrel Energy,APAC,Enterprise,Onboarding,Training environment missing sample data,Waiting on Customer,d.moreau,58.5,2,1
+MER-1028,2026-07-16 20:00,Ridgeway Auto,APAC,Enterprise,Performance,Reports time out during month end,In Progress,j.lindqvist,37.8,2,3
+MER-1029,2026-06-28 01:00,Marrow Analytics,North America,Enterprise,Data Export,Scheduled export never arrived,Waiting on Customer,m.okafor,1.9,0,5
+MER-1030,2026-06-13 14:00,Harborline Bank,North America,Pro,Feature Request,Need audit log retention beyond 90 days,In Progress,m.okafor,13.4,1,4
+MER-1031,2026-06-27 09:00,Summit Rail,North America,Enterprise,Performance,Dashboard takes 40 seconds to load,Waiting on Customer,m.okafor,1.6,1,5
+MER-1032,2026-07-25 04:00,Harborline Bank,Europe,Free,Performance,Dashboard takes 40 seconds to load,Open,p.nair,15.3,1,4
+MER-1033,2026-06-08 18:00,Lantern Grocery,LATAM,Enterprise,Data Export,CSV export times out on large workspaces,Waiting on Customer,p.nair,3.3,0,5
+MER-1034,2026-06-02 15:00,Rushmere Fitness,APAC,Pro,Data Export,Cannot export more than 10k rows,In Progress,s.tanaka,14.8,0,4
+MER-1035,2026-07-18 13:00,Glasswing Studios,APAC,Enterprise,Billing,Card declined but plan still shows active,Open,j.lindqvist,55.2,1,1
+MER-1036,2026-07-11 01:00,Deepwell Mining,Europe,Enterprise,API Errors,429 rate limit on endpoints that used to work,Resolved,d.moreau,5.9,1,5
+MER-1037,2026-07-01 04:00,Cinder Logistics,APAC,Pro,Onboarding,Bulk user import rejects valid emails,Waiting on Customer,p.nair,3.0,0,5
+MER-1038,2026-06-12 04:00,Thistle Education,LATAM,Pro,Data Export,Cannot export more than 10k rows,Resolved,s.tanaka,14.2,0,3
+MER-1039,2026-06-03 19:00,Cinder Logistics,Europe,Free,API Errors,Webhook deliveries failing with 500,In Progress,p.nair,8.5,0,3
+MER-1040,2026-06-14 23:00,Vantage Foods,APAC,Free,API Errors,429 rate limit on endpoints that used to work,Open,p.nair,27.7,1,3
+MER-1041,2026-07-28 08:00,Ironvale Manufacturing,APAC,Enterprise,Data Export,Export missing custom fields,In Progress,j.lindqvist,60.5,1,2
+MER-1042,2026-06-26 04:00,Copperline Travel,Europe,Pro,API Errors,429 rate limit on endpoints that used to work,In Progress,s.tanaka,13.7,1,2
+MER-1043,2026-07-29 23:00,Harborline Bank,APAC,Pro,Billing,Tax ID missing from receipt,Resolved,s.tanaka,9.5,2,4
+MER-1044,2026-07-19 15:00,Lantern Grocery,LATAM,Pro,API Errors,Webhook deliveries failing with 500,Waiting on Customer,j.lindqvist,6.2,0,5
+MER-1045,2026-06-27 09:00,Fernbrook Labs,Europe,Pro,Login / SSO,SSO users land on the wrong workspace,Open,a.reyes,8.4,0,4
+MER-1046,2026-07-21 18:00,Northwind Retail,North America,Free,Integrations,Slack notifications stopped after reauth,In Progress,d.moreau,22.1,1,2
+MER-1047,2026-06-12 06:00,Deepwell Mining,Europe,Free,Performance,Reports time out during month end,Open,s.tanaka,24.3,1,4
+MER-1048,2026-06-27 04:00,Kestrel Energy,APAC,Free,Billing,Need annual billing instead of monthly,Open,a.reyes,17.3,0,2
+MER-1049,2026-07-23 01:00,Bramble Fashion,APAC,Free,Billing,Card declined but plan still shows active,Resolved,p.nair,13.2,0,4
+MER-1050,2026-06-16 05:00,Northwind Retail,Europe,Free,API Errors,429 rate limit on endpoints that used to work,Waiting on Customer,d.moreau,27.4,1,3
+MER-1051,2026-07-08 05:00,Ironvale Manufacturing,Europe,Enterprise,Login / SSO,SSO users land on the wrong workspace,Waiting on Customer,j.lindqvist,5.3,0,4
+MER-1052,2026-07-24 09:00,Thistle Education,Europe,Free,Billing,Need annual billing instead of monthly,Waiting on Customer,d.moreau,17.0,1,2
